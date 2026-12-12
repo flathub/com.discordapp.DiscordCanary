@@ -91,8 +91,11 @@
   </supports>
   <update_contact>me_at_modder.pw</update_contact>
   <releases>
-    <release version="1.0.2572" date="2026-12-09">
+    <release version="1.0.2578" date="2026-12-12">
       <description></description>
+    </release>
+    <release version="1.0.2572" date="2026-12-09">
+      <description/>
     </release>
     <release version="1.0.2544" date="2026-12-05">
       <description/>
