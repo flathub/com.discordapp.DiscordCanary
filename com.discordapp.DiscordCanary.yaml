@@ -147,8 +147,8 @@ modules:
     sources:
       - type: file
         dest-filename: discord_full.tar.br
-        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2579/full.distro
-        sha256: deed3b6d40c216a443ae595e923fceecba1fa0a7d872a85a96223881ad1590b5
+        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2584/full.distro
+        sha256: 32c77c349e27f7172574214659317fab4c97c0cf3c720b0c9ca81554caebfa3d
         x-checker-data:
           type: json
           url: https://discord.com/api/updates/canary?platform=linux
@@ -159,8 +159,8 @@ modules:
       - type: archive
         dest-filename: discord_bootstrap.tar.gz
         strip-components: 0
-        url: https://dl-canary.discordapp.net/apps/linux/1.0.2579/discord-canary-1.0.2579.tar.gz
-        sha256: a59241452bc3d20f0d4ada7a37a4926257a1e7d4ac6e0d978fc93d49f8103db4
+        url: https://dl-canary.discordapp.net/apps/linux/1.0.2584/discord-canary-1.0.2584.tar.gz
+        sha256: 73e680c74ad2e5b7f0d98004bd918144ed25629941d5fad92b6c49fbe331f83e
         x-checker-data:
           type: json
           url: https://discord.com/api/updates/canary?platform=linux
@@ -168,8 +168,8 @@ modules:
           url-query: '"https://dl-canary.discordapp.net/apps/linux/\($version)/discord-canary-\($version).tar.gz"'
       - type: file
         dest-filename: discord_desktop_core_module.tar.br
-        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2579/discord_desktop_core/1/full.distro
-        sha256: a73f27b9d7f69f5f25d14ff904bb21ca2d227a84613fd84f0ab4245b3ced69fd
+        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2584/discord_desktop_core/1/full.distro
+        sha256: 33cdc2c0744a35cb7810a9a80dcdb51df33409603bb7d1e0df6096c91bc06f80
         x-checker-data:
           type: json
           url: https://discord.com/api/updates/canary?platform=linux
@@ -205,8 +205,8 @@ modules:
           url-query: '"https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/\($version)/discord_krisp/1/full.distro"'
       - type: file
         dest-filename: discord_rpc_module.tar.br
-        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2579/discord_rpc/1/full.distro
-        sha256: a0b03c837c1103403ae50e0977e648b85d842c9571d9459f496c9086e71afbe4
+        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2584/discord_rpc/1/full.distro
+        sha256: 0b9f9c9c9584013e0d9b46061a2e74986672b58983d521e0bb8ee6b52d2a5cf1
         x-checker-data:
           type: json
           url: https://discord.com/api/updates/canary?platform=linux
@@ -214,8 +214,8 @@ modules:
           url-query: '"https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/\($version)/discord_rpc/1/full.distro"'
       - type: file
         dest-filename: discord_spellcheck_module.tar.br
-        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2579/discord_spellcheck/1/full.distro
-        sha256: 1f04871e18c06960f724c6c08dc3fd8f40707c54af298ab60f0a5171778b4944
+        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2584/discord_spellcheck/1/full.distro
+        sha256: ed1de89876c9b0cee7c1c226beb337e5fa7aa2a1c710c25f4134d3b72d8f4b47
         x-checker-data:
           type: json
           url: https://discord.com/api/updates/canary?platform=linux
@@ -223,8 +223,8 @@ modules:
           url-query: '"https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/\($version)/discord_spellcheck/1/full.distro"'
       - type: file
         dest-filename: discord_utils_module.tar.br
-        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2579/discord_utils/1/full.distro
-        sha256: 5be73e930a497c6bdfeb85ab5ca8323227bbcdb348fea4351515a364658b165b
+        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2584/discord_utils/1/full.distro
+        sha256: 1d3d52ab5b7bff5a53c4208493bbb10ca67a6dbbeba692e1a1bd1bf2cc3742a5
         x-checker-data:
           type: json
           url: https://discord.com/api/updates/canary?platform=linux
@@ -232,8 +232,8 @@ modules:
           url-query: '"https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/\($version)/discord_utils/1/full.distro"'
       - type: file
         dest-filename: discord_voice_module.tar.br
-        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2579/discord_voice/1/full.distro
-        sha256: c8aaea739e041efea9991d1fa6a7651e3e783d758abb80c82c5158b1978dc41a
+        url: https://canary.dl2.discordapp.net/distro/app/canary/linux/x64/1.0.2584/discord_voice/1/full.distro
+        sha256: 4ef2844f28b2d019c2a8a2bd2599b9ad7585e32953641b3d2ebfd83c71b71ea8
         x-checker-data:
           type: json
           url: https://discord.com/api/updates/canary?platform=linux
